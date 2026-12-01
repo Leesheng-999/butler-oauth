@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>butler — 個人帳單管家</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; font: 16px/1.75 -apple-system, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+         color: #1f2328; background: #fbfaf8; }
+  main { max-width: 46rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+  h1 { font-size: 2rem; margin: 0 0 .25rem; letter-spacing: .02em; }
+  .sub { color: #6b6f76; margin: 0 0 2rem; }
+  h2 { font-size: 1.1rem; margin: 2.2rem 0 .5rem; }
+  p, li { margin: .5rem 0; }
+  ul { padding-left: 1.2rem; }
+  a { color: #1a5fb4; }
+  .card { background: #fff; border: 1px solid #e5e1da; border-radius: 12px; padding: 1.25rem 1.4rem; margin: 1.5rem 0; }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid #e5e1da; color: #6b6f76; font-size: .9rem; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e3dd; background: #17181a; }
+    .card { background: #1f2124; border-color: #2e3134; }
+    a { color: #8ab4f8; }
+    footer { border-color: #2e3134; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>butler</h1>
+  <p class="sub">個人自用的帳單整理程式（Google OAuth 應用程式說明頁）</p>
+
+  <div class="card">
+    <p><strong>butler 不是對外的網路服務</strong>，只供本人與家人使用，沒有註冊、沒有帳號、沒有其他使用者。</p>
+  </div>
+
+  <h2>它做什麼</h2>
+  <p>家人把手機拍下的帳單截圖或 PDF 丟進 Google Drive 的共用資料夾「管家收件匣」；butler 在我自己家裡的電腦上讀取這些檔案，辨識金額、到期日、機構，整理進本機的帳本資料庫，然後把處理完的檔案搬到同一個資料夾的「已處理」。</p>
+
+  <h2>為什麼需要 Google 授權</h2>
+  <p>讀取與搬移「管家收件匣」裡的檔案，需要透過 Google Drive API。這個網站只是 Google OAuth 同意畫面要求填寫的「應用程式首頁」，內容就是說明用途；真正的資料處理全部在本人電腦上完成。</p>
+
+  <h2>隱私</h2>
+  <p>請見 <a href="./privacy.html">隱私權政策</a>。</p>
+
+  <h2>聯絡</h2>
+  <p>GitHub：<a href="https://github.com/Leesheng-999">@Leesheng-999</a></p>
+
+  <footer>本頁由 butler 專案維護者（個人）自行建立，僅供 OAuth 應用程式說明使用。</footer>
+</main>
+</body>
+</html>

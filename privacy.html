@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>butler 隱私權政策</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; font: 16px/1.75 -apple-system, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+         color: #1f2328; background: #fbfaf8; }
+  main { max-width: 46rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+  h1 { font-size: 1.8rem; margin: 0 0 .25rem; }
+  .meta { color: #6b6f76; font-size: .9rem; margin-bottom: 2rem; }
+  h2 { font-size: 1.08rem; margin: 2rem 0 .4rem; }
+  p, li { margin: .45rem 0; }
+  ul { padding-left: 1.2rem; }
+  code { background: #eee9e2; padding: .1em .35em; border-radius: 4px; font-size: .92em; }
+  a { color: #1a5fb4; }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid #e5e1da; color: #6b6f76; font-size: .9rem; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e3dd; background: #17181a; }
+    code { background: #2a2d31; }
+    a { color: #8ab4f8; }
+    footer { border-color: #2e3134; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>butler 隱私權政策</h1>
+  <p class="meta">最後更新：2026-12-01　適用應用程式：butler（Google Cloud 專案「Butler」的 OAuth 用戶端）</p>
+
+  <h2>1. 適用範圍</h2>
+  <p>本政策說明 butler 這個個人自用程式如何取得、使用與保存 Google 使用者資料。butler 只供本人及家人使用，不對外提供服務、不開放註冊，也沒有其他使用者。</p>
+
+  <h2>2. 存取的 Google 使用者資料</h2>
+  <ul>
+    <li>透過 Google Drive API 存取本人 Google 帳號的雲端硬碟，授權範圍為 <code>https://www.googleapis.com/auth/drive</code>。</li>
+    <li>實際只會讀取、下載與搬移共用資料夾「管家收件匣」裡的檔案（主要是帳單截圖與 PDF），並把處理完成的檔案搬到該資料夾下的「已處理」。</li>
+    <li>Google 的授權範圍沒有「只限某一個資料夾」的選項，因此授權字面上涵蓋整顆雲端硬碟；但程式只操作上述資料夾，不讀取、不修改、不刪除其他檔案。</li>
+    <li>不存取 Gmail、通訊錄、日曆或其他 Google 服務；不取得 Google 帳號密碼（登入一律由 Google 帳號頁面完成）。</li>
+  </ul>
+
+  <h2>3. 資料用途</h2>
+  <p>唯一的用途是：把家人上傳的帳單檔案辨識出金額、到期日與機構，整理成個人的帳本資料庫，方便記帳與提醒繳費。</p>
+
+  <h2>4. 資料的儲存與保存</h2>
+  <ul>
+    <li>帳單原檔下載後保存在本人自己家中的電腦（Linux），目錄權限僅本人帳號可讀（0700／0600）。</li>
+    <li>OAuth 憑證（refresh token）只存在同一台電腦的 rclone 設定檔（權限 0600），不會上傳到任何其他伺服器。</li>
+    <li>程式沒有雲端伺服器、沒有資料庫服務、沒有第三方分析或追蹤工具。</li>
+  </ul>
+
+  <h2>5. 分享</h2>
+  <p>不販售、不出租、不交換，也不提供給任何廣告商或第三方。除了與 Google API 之間的通訊外，資料不會離開本人電腦。</p>
+
+  <h2>6. Google API 服務使用者資料政策（Limited Use）</h2>
+  <p>butler 對 Google API 取得資訊的使用，遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服務使用者資料政策</a>，包含其中的「有限使用（Limited Use）」要求：不將 Google 使用者資料用於廣告、不轉售、不轉讓，也不用於訓練或改善通用的人工智慧／機器學習模型（除為提供本程式功能所必要者外）。</p>
+
+  <h2>7. 撤銷授權與刪除資料</h2>
+  <p>本人可隨時到 Google 帳號的「安全性 → 第三方應用程式與服務」移除 butler 的存取權；撤銷後本程式即無法再取得任何 Drive 資料。本機上的帳單檔案與資料庫可自行刪除，刪除後不留備份。</p>
+
+  <h2>8. 聯絡方式</h2>
+  <p>GitHub：<a href="https://github.com/Leesheng-999">@Leesheng-999</a></p>
+
+  <h2>9. 政策變更</h2>
+  <p>本政策如有修訂，會直接更新本頁並更改頁首的「最後更新」日期。</p>
+
+  <footer>本頁由 butler 專案維護者（個人）自行建立，僅供 Google OAuth 同意畫面使用。</footer>
+</main>
+</body>
+</html>
